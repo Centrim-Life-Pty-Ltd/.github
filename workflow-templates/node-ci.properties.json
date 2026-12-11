@@ -1,0 +1,7 @@
+{
+  "name": "Centrim Node / TypeScript CI",
+  "description": "Lint, type-check, test and build a Centrim Life TypeScript or React project using the shared reusable workflow.",
+  "iconName": "octicon checklist",
+  "categories": ["TypeScript", "JavaScript"],
+  "filePatterns": ["package.json$", "tsconfig.json$"]
+}
