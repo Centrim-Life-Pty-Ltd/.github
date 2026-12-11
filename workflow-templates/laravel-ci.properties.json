@@ -1,0 +1,7 @@
+{
+  "name": "Centrim Laravel CI",
+  "description": "Install dependencies, check code style and run tests for a Centrim Life Laravel application or API.",
+  "iconName": "octicon checklist",
+  "categories": ["PHP", "Laravel"],
+  "filePatterns": ["composer.json$", "artisan$"]
+}

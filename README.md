@@ -12,7 +12,6 @@ GitHub automatically uses these files in any repository in the organisation that
 | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | Bug report and feature request forms |
 | [`.github/pull_request_template.md`](.github/pull_request_template.md) | Pull request checklist |
 | [`workflow-templates/`](workflow-templates) | Starter GitHub Actions workflows (Actions → New workflow) |
-| [`.github/workflows/`](.github/workflows) | Reusable workflows that other repositories can call |
 
 To override a default, add a file with the same name to the individual repository.
 

@@ -1,0 +1,6 @@
+{
+  "name": "Centrim PR title check",
+  "description": "Fails a pull request whose title does not follow the Centrim Life Conventional Commits format, e.g. feat(residents): add search by room number [CL-123].",
+  "iconName": "octicon git-pull-request",
+  "categories": ["Automation"]
+}
